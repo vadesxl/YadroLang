@@ -25,4 +25,4 @@
 GitHub-hosted Ubuntu median: compile 1.3997 ms, Ethical Analyzer 0.1574 ms, MCP scan 0.3683 ms.
 
 ## [2.0.0] - 2026-07-10
-Compiler hardening, reason-specific security regression tests, cross-platform CI, production audit и коммерческий roadmap.
+Compiler hardening, reason-specific security regression tests, cross-platform CI, production audit и дорожная карта развития.
