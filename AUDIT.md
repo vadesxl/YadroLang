@@ -1,7 +1,7 @@
 # Финальный технический аудит Yadro Guard v2.1.0
 
 ## Вердикт
-Критерии commercial MVP выполнены в документированной области. В протестированных source/policy/MCP путях нет известных critical/high soundness defects.
+Критерии стабильного релиза выполнены в документированной области. В протестированных source/policy/MCP путях нет известных critical/high soundness defects.
 
 ## Проверенные контроли
 - Деклассификация по меткам и межпроцедурные multi-label сводки.
@@ -23,4 +23,4 @@ Compile 1.3997 ms median; Ethical Analyzer 0.1574 ms; MCP scan 0.3683 ms на Gi
 - Фронтенды дублируются; parity пока поддерживается зеркальной инженерией.
 
 ## Рекомендация
-Публиковать v2.1.0 как commercial MVP и искать design partners. Не позиционировать как завершённый general-purpose systems language или universal MCP importer.
+Публиковать v2.1.0 как открытый релиз под GPL-3.0-only для независимой проверки и развития сообщества. Не позиционировать как завершённый general-purpose systems language или universal MCP importer.
